@@ -1,0 +1,178 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --dark-magenta: hsl(300, 43%, 22%);
+  --soft-pink: hsl(333, 80%, 67%);
+  --dark-grayish-magenta: hsl(303, 10%, 53%);
+  --light-grayish-magenta: hsl(300, 24%, 96%);
+  --White-color: hsl(0, 0, 100%);
+}
+body {
+  font-family: "League Spartan", sans-serif;
+  background-image: url(../images/bg-pattern-top-desktop.svg);
+}
+@media (width: 767px) {
+  body {
+    background-image: url(../images/bg-pattern-top-mobile.svg);
+  }
+}
+.section-1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+}
+@media (max-width: 767px) {
+  .section-1 {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+.section-1 .card-1 {
+  flex: 1;
+  margin-right: 100px;
+}
+@media (max-width: 767px) {
+  .section-1 .card-1 {
+    margin-right: 0;
+  }
+}
+.section-1 .card-1 h1 {
+  font-size: 65px;
+  color: var(--dark-magenta);
+  margin-bottom: 20px;
+}
+@media (max-width: 767px) {
+  .section-1 .card-1 h1 {
+    text-align: center;
+    font-size: 45px;
+  }
+}
+.section-1 .card-1 p {
+  font-size: 23px;
+  line-height: 1.1;
+  color: var(--dark-grayish-magenta);
+  font-weight: 400;
+}
+@media (max-width: 767px) {
+  .section-1 .card-1 p {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 60px;
+  }
+}
+.section-1 .card-2 {
+  flex: 1;
+}
+
+.section-1 .card-2 .rate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--light-grayish-magenta);
+  padding: 15px;
+  margin-bottom: 15px;
+  width: 450px;
+}
+@media (max-width: 767px) {
+  .section-1 .card-2 .rate {
+    display: block;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+}
+.section-1 .card-2 .rate-2 {
+  transform: translateX(40px);
+}
+@media (max-width: 767px) {
+  .section-1 .card-2 .rate-2 {
+    transform: translateX(0);
+  }
+}
+.section-1 .card-2 .rate-3 {
+  transform: translateX(80px);
+}
+@media (max-width: 767px) {
+  .section-1 .card-2 .rate-3 {
+    transform: translateX(0);
+  }
+}
+.section-1 .card-2 .rate .stars {
+  margin-right: 30px;
+}
+
+.section-1 .card-2 .rate p {
+  color: var(--dark-magenta);
+  font-weight: 700;
+}
+@media (max-width: 767px) {
+  .section-1 .card-2 .rate p {
+    font-size: 18px;
+  }
+}
+.section-2 {
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+@media (max-width: 767px) {
+  .section-2 {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: -30px;
+    padding: 10px;
+  }
+}
+.section-2 .buyer {
+  padding: 40px;
+  background-color: var(--dark-magenta);
+  width: 385px;
+  border-radius: 10px;
+}
+@media (max-width: 767px) {
+  .section-2 .buyer {
+    width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+.section-2 .buyer-2 {
+  transform: translateY(20px);
+}
+.section-2 .buyer-3 {
+  transform: translateY(40px);
+}
+.section-2 .buyer .cont {
+  display: flex;
+  align-items: center;
+}
+.section-2 .buyer .cont img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.section-2 .buyer .cont h4 {
+  color: white;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+.section-2 .buyer .cont p {
+  color: var(--soft-pink);
+}
+
+.section-2 .buyer .text {
+  color: white;
+  font-size: 20px;
+  font-weight: 200;
+  margin-top: 20px;
+}
